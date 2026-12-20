@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "slots": [
+    "year",
+    "runtime",
+    "boxOffice",
+    "rating",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 333339,
+      "title": "Ready Player One",
+      "poster": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
+      "year": 2018,
+      "rating": 7.581,
+      "revenue": 607274134,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 140
+    },
+    {
+      "id": 609681,
+      "title": "The Marvels",
+      "poster": "/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+      "year": 2023,
+      "rating": 5.891,
+      "revenue": 206136825,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "runtime": 105
+    },
+    {
+      "id": 10198,
+      "title": "The Princess and the Frog",
+      "poster": "/yprv5PbnEksoVj2v6XEnDBg9joR.jpg",
+      "year": 2009,
+      "rating": 7.241,
+      "revenue": 270997378,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Romance",
+        "Fantasy",
+        "Family"
+      ],
+      "runtime": 98
+    },
+    {
+      "id": 9487,
+      "title": "A Bug's Life",
+      "poster": "/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+      "year": 1998,
+      "rating": 6.984,
+      "revenue": 363258859,
+      "genreCount": 4,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 95
+    },
+    {
+      "id": 345887,
+      "title": "The Equalizer 2",
+      "poster": "/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg",
+      "year": 2018,
+      "rating": 6.797,
+      "revenue": 190400157,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 121
+    }
+  ]
+}

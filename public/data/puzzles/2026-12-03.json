@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-03",
+  "slots": [
+    "boxOffice",
+    "genres",
+    "runtime",
+    "rating",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 840326,
+      "title": "Sisu",
+      "poster": "/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "year": 2022,
+      "rating": 7.37,
+      "revenue": 14281199,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "War",
+        "Thriller"
+      ],
+      "runtime": 91
+    },
+    {
+      "id": 149871,
+      "title": "The Tale of The Princess Kaguya",
+      "poster": "/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
+      "year": 2013,
+      "rating": 8.085,
+      "revenue": 24366656,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 1503762,
+      "title": "Sense and Sensibility",
+      "poster": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "year": 2026,
+      "rating": 7.225,
+      "revenue": 42856876,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 771,
+      "title": "Home Alone",
+      "poster": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "year": 1990,
+      "rating": 7.474,
+      "revenue": 476684675,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 103
+    },
+    {
+      "id": 10191,
+      "title": "How to Train Your Dragon",
+      "poster": "/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+      "year": 2010,
+      "rating": 7.867,
+      "revenue": 495141736,
+      "genreCount": 4,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Animation",
+        "Family"
+      ],
+      "runtime": 98
+    }
+  ]
+}

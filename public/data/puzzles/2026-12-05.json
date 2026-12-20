@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-05",
+  "slots": [
+    "year",
+    "boxOffice",
+    "rating",
+    "runtime",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 81,
+      "title": "Warriors of the Wind",
+      "poster": "/tcrkfB8SRPQCgwI88hQScua6nxh.jpg",
+      "year": 1984,
+      "rating": 7.94,
+      "revenue": 9016411,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "runtime": 95
+    },
+    {
+      "id": 474350,
+      "title": "It Chapter Two",
+      "poster": "/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
+      "year": 2019,
+      "rating": 6.825,
+      "revenue": 473123154,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": 169
+    },
+    {
+      "id": 423,
+      "title": "The Pianist",
+      "poster": "/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+      "year": 2002,
+      "rating": 8.368,
+      "revenue": 120098945,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 150
+    },
+    {
+      "id": 696506,
+      "title": "Mickey 17",
+      "poster": "/edKpE9B5qN3e559OuMCLZdW1iBZ.jpg",
+      "year": 2025,
+      "rating": 6.822,
+      "revenue": 133542263,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 508883,
+      "title": "The Boy and the Heron",
+      "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+      "year": 2023,
+      "rating": 7.382,
+      "revenue": 295611188,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "runtime": 124
+    }
+  ]
+}

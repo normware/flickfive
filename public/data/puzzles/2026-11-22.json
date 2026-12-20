@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "slots": [
+    "genres",
+    "runtime",
+    "boxOffice",
+    "year",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 512195,
+      "title": "Red Notice",
+      "poster": "/lAXONuqg41NwUMuzMiFvicDET9Y.jpg",
+      "year": 2021,
+      "rating": 6.705,
+      "revenue": 178143,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 118
+    },
+    {
+      "id": 17979,
+      "title": "A Christmas Carol",
+      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
+      "year": 2009,
+      "rating": 6.918,
+      "revenue": 325286646,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
+      "runtime": 96
+    },
+    {
+      "id": 598,
+      "title": "City of God",
+      "poster": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg",
+      "year": 2002,
+      "rating": 8.4,
+      "revenue": 30641770,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 129
+    },
+    {
+      "id": 1408208,
+      "title": "Exit 8",
+      "poster": "/nQXYTvm6AY4WmtcPskroqC7Skh.jpg",
+      "year": 2025,
+      "rating": 7,
+      "revenue": 43892680,
+      "genreCount": 2,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": 95
+    },
+    {
+      "id": 37724,
+      "title": "Skyfall",
+      "poster": "/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg",
+      "year": 2012,
+      "rating": 7.269,
+      "revenue": 1108594176,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 143
+    }
+  ]
+}

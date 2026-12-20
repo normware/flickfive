@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-22",
+  "slots": [
+    "rating",
+    "runtime",
+    "boxOffice",
+    "genres",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 10719,
+      "title": "Elf",
+      "poster": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "year": 2003,
+      "rating": 6.685,
+      "revenue": 228500000,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 97
+    },
+    {
+      "id": 45612,
+      "title": "Source Code",
+      "poster": "/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg",
+      "year": 2011,
+      "rating": 7.313,
+      "revenue": 147332697,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "runtime": 93
+    },
+    {
+      "id": 64690,
+      "title": "Drive",
+      "poster": "/602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
+      "year": 2011,
+      "rating": 7.582,
+      "revenue": 79713640,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 100
+    },
+    {
+      "id": 787,
+      "title": "Mr. & Mrs. Smith",
+      "poster": "/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
+      "year": 2005,
+      "rating": 6.694,
+      "revenue": 487287646,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 120
+    },
+    {
+      "id": 246655,
+      "title": "X-Men: Apocalypse",
+      "poster": "/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+      "year": 2016,
+      "rating": 6.532,
+      "revenue": 543934787,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Fantasy",
+        "Action"
+      ],
+      "runtime": 144
+    }
+  ]
+}

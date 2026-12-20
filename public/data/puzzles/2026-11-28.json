@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-28",
+  "slots": [
+    "boxOffice",
+    "genres",
+    "rating",
+    "year",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 629,
+      "title": "The Usual Suspects",
+      "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+      "year": 1995,
+      "rating": 8.162,
+      "revenue": 23300000,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 106
+    },
+    {
+      "id": 493922,
+      "title": "Hereditary",
+      "poster": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+      "year": 2018,
+      "rating": 7.296,
+      "revenue": 87796204,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 128
+    },
+    {
+      "id": 345940,
+      "title": "The Meg",
+      "poster": "/eyWICPcxOuTcDDDbTMOZawoOn8d.jpg",
+      "year": 2018,
+      "rating": 6.244,
+      "revenue": 530517320,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Horror"
+      ],
+      "runtime": 113
+    },
+    {
+      "id": 158852,
+      "title": "Tomorrowland",
+      "poster": "/kziYpr5Nfw60P0My8aj1sgCEqed.jpg",
+      "year": 2015,
+      "rating": 6.313,
+      "revenue": 209200000,
+      "genreCount": 4,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "runtime": 130
+    },
+    {
+      "id": 150689,
+      "title": "Cinderella",
+      "poster": "/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "year": 2015,
+      "rating": 6.826,
+      "revenue": 543514353,
+      "genreCount": 4,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Family",
+        "Drama"
+      ],
+      "runtime": 105
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-19",
+  "slots": [
+    "runtime",
+    "rating",
+    "boxOffice",
+    "year",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 321612,
+      "title": "Beauty and the Beast",
+      "poster": "/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
+      "year": 2017,
+      "rating": 6.977,
+      "revenue": 1266115964,
+      "genreCount": 3,
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Romance"
+      ],
+      "runtime": 129
+    },
+    {
+      "id": 1165366,
+      "title": "De Gaulle: Résistance",
+      "poster": "/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+      "year": 2026,
+      "rating": 7.814,
+      "revenue": 18752948,
+      "genreCount": 3,
+      "genres": [
+        "History",
+        "Drama",
+        "War"
+      ],
+      "runtime": 160
+    },
+    {
+      "id": 283995,
+      "title": "Guardians of the Galaxy Vol. 2",
+      "poster": "/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+      "year": 2017,
+      "rating": 7.607,
+      "revenue": 863756051,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 1477104,
+      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "poster": "/gayX49siwXf8eNs16rtk1fI91Ey.jpg",
+      "year": 2026,
+      "rating": 7.306,
+      "revenue": 13438550,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 81
+    },
+    {
+      "id": 607833,
+      "title": "The Intern",
+      "poster": "/pDJEuLTnzYMOPsvpyg3VRWilalp.jpg",
+      "year": 2026,
+      "rating": 6.4,
+      "revenue": 6400000,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": 132
+    }
+  ]
+}

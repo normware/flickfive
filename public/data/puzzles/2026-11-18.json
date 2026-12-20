@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-18",
+  "slots": [
+    "boxOffice",
+    "runtime",
+    "year",
+    "rating",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 28,
+      "title": "Apocalypse Now",
+      "poster": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+      "year": 1979,
+      "rating": 8.256,
+      "revenue": 150000000,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 147
+    },
+    {
+      "id": 396535,
+      "title": "Train to Busan",
+      "poster": "/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg",
+      "year": 2016,
+      "rating": 7.75,
+      "revenue": 87547518,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller",
+        "Adventure"
+      ],
+      "runtime": 118
+    },
+    {
+      "id": 680493,
+      "title": "Return to Silent Hill",
+      "poster": "/wR7SLLw8me86JTf0a0o3KScJD7r.jpg",
+      "year": 2026,
+      "rating": 5.3,
+      "revenue": 47976996,
+      "genreCount": 2,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": 106
+    },
+    {
+      "id": 577922,
+      "title": "Tenet",
+      "poster": "/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg",
+      "year": 2020,
+      "rating": 7.2,
+      "revenue": 365304105,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 150
+    },
+    {
+      "id": 77,
+      "title": "Memento",
+      "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+      "year": 2000,
+      "rating": 8.175,
+      "revenue": 40060108,
+      "genreCount": 2,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 113
+    }
+  ]
+}

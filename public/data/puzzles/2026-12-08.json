@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "slots": [
+    "year",
+    "runtime",
+    "genres",
+    "boxOffice",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 91314,
+      "title": "Transformers: Age of Extinction",
+      "poster": "/jyzrfx2WaeY60kYZpPYepSjGz4S.jpg",
+      "year": 2014,
+      "rating": 5.975,
+      "revenue": 1105261713,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime": 165
+    },
+    {
+      "id": 550988,
+      "title": "Free Guy",
+      "poster": "/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "year": 2021,
+      "rating": 7.417,
+      "revenue": 331526598,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 115
+    },
+    {
+      "id": 2105,
+      "title": "American Pie",
+      "poster": "/5P68by2Thn8wHAziyWGEw2O7hco.jpg",
+      "year": 1999,
+      "rating": 6.693,
+      "revenue": 235483004,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 95
+    },
+    {
+      "id": 615457,
+      "title": "Nobody",
+      "poster": "/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "year": 2021,
+      "rating": 7.843,
+      "revenue": 57512470,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 91
+    },
+    {
+      "id": 467905,
+      "title": "How to Make a Killing",
+      "poster": "/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
+      "year": 2026,
+      "rating": 6.836,
+      "revenue": 21655441,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 105
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-08-21",
+  "slots": [
+    "boxOffice",
+    "rating",
+    "year",
+    "runtime",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 1284465,
+      "title": "The Death of Robin Hood",
+      "poster": "/92Tsfx7SFafOqWsotvrlJbHyehd.jpg",
+      "year": 2026,
+      "rating": 6.3,
+      "revenue": 3200000,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Action"
+      ],
+      "runtime": 123
+    },
+    {
+      "id": 238,
+      "title": "The Godfather",
+      "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "year": 1972,
+      "rating": 8.7,
+      "revenue": 245066411,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 175
+    },
+    {
+      "id": 1930,
+      "title": "The Amazing Spider-Man",
+      "poster": "/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
+      "year": 2012,
+      "rating": 6.75,
+      "revenue": 758725893,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 299536,
+      "title": "Avengers: Infinity War",
+      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "year": 2018,
+      "rating": 8.24,
+      "revenue": 2052415039,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 149
+    },
+    {
+      "id": 936075,
+      "title": "Michael",
+      "poster": "/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg",
+      "year": 2026,
+      "rating": 8.681,
+      "revenue": 1021000000,
+      "genreCount": 2,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "runtime": 128
+    }
+  ]
+}

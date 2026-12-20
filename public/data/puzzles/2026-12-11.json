@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "slots": [
+    "genres",
+    "boxOffice",
+    "runtime",
+    "year",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 1316092,
+      "title": "“Wuthering Heights”",
+      "poster": "/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg",
+      "year": 2026,
+      "rating": 6.605,
+      "revenue": 241601072,
+      "genreCount": 2,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 841,
+      "title": "Dune",
+      "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+      "year": 1984,
+      "rating": 6.2,
+      "revenue": 31502434,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 627,
+      "title": "Trainspotting",
+      "poster": "/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+      "year": 1996,
+      "rating": 7.958,
+      "revenue": 71981823,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 94
+    },
+    {
+      "id": 44214,
+      "title": "Black Swan",
+      "poster": "/viWheBd44bouiLCHgNMvahLThqx.jpg",
+      "year": 2010,
+      "rating": 7.686,
+      "revenue": 329398046,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": 108
+    },
+    {
+      "id": 1891,
+      "title": "The Empire Strikes Back",
+      "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+      "year": 1980,
+      "rating": 8.393,
+      "revenue": 538400000,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 124
+    }
+  ]
+}

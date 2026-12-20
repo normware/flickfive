@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "slots": [
+    "runtime",
+    "year",
+    "rating",
+    "genres",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 5825,
+      "title": "National Lampoon's Christmas Vacation",
+      "poster": "/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+      "year": 1989,
+      "rating": 7.225,
+      "revenue": 74542088,
+      "genreCount": 1,
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 97
+    },
+    {
+      "id": 95,
+      "title": "Armageddon",
+      "poster": "/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg",
+      "year": 1998,
+      "rating": 6.835,
+      "revenue": 553799566,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 151
+    },
+    {
+      "id": 578,
+      "title": "Jaws",
+      "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "year": 1975,
+      "rating": 7.686,
+      "revenue": 470653000,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Adventure"
+      ],
+      "runtime": 124
+    },
+    {
+      "id": 102899,
+      "title": "Ant-Man",
+      "poster": "/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+      "year": 2015,
+      "rating": 7.065,
+      "revenue": 519311965,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "runtime": 117
+    },
+    {
+      "id": 1244523,
+      "title": "Beware Boiúna",
+      "poster": "/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "year": 2026,
+      "rating": 5.948,
+      "revenue": 1038502,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": 103
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-18",
+  "slots": [
+    "rating",
+    "runtime",
+    "year",
+    "genres",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 1038392,
+      "title": "The Conjuring: Last Rites",
+      "poster": "/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "year": 2025,
+      "rating": 6.947,
+      "revenue": 499256445,
+      "genreCount": 1,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 1949,
+      "title": "Zodiac",
+      "poster": "/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+      "year": 2007,
+      "rating": 7.535,
+      "revenue": 84785914,
+      "genreCount": 3,
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 157
+    },
+    {
+      "id": 9769,
+      "title": "Lolita",
+      "poster": "/8ThaGfEW2tJleBYRUXQ6UUOl00d.jpg",
+      "year": 1997,
+      "rating": 7.098,
+      "revenue": 1100000,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 137106,
+      "title": "The Lego Movie",
+      "poster": "/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+      "year": 2014,
+      "rating": 7.435,
+      "revenue": 470759687,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 100
+    },
+    {
+      "id": 510,
+      "title": "One Flew Over the Cuckoo's Nest",
+      "poster": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg",
+      "year": 1975,
+      "rating": 8.402,
+      "revenue": 108981275,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 135
+    }
+  ]
+}

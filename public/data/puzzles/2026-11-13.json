@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-13",
+  "slots": [
+    "runtime",
+    "rating",
+    "boxOffice",
+    "genres",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 9495,
+      "title": "The Crow",
+      "poster": "/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+      "year": 1994,
+      "rating": 7.5,
+      "revenue": 93722164,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 102
+    },
+    {
+      "id": 245891,
+      "title": "John Wick",
+      "poster": "/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+      "year": 2014,
+      "rating": 7.468,
+      "revenue": 86085191,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 101
+    },
+    {
+      "id": 2251,
+      "title": "Unfaithful",
+      "poster": "/k8qn3o8AomSJd91HPpxQrw1KYN3.jpg",
+      "year": 2002,
+      "rating": 6.7,
+      "revenue": 119137784,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 124
+    },
+    {
+      "id": 68726,
+      "title": "Pacific Rim",
+      "poster": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+      "year": 2013,
+      "rating": 6.95,
+      "revenue": 411000000,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 131
+    },
+    {
+      "id": 106,
+      "title": "Predator",
+      "poster": "/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+      "year": 1987,
+      "rating": 7.587,
+      "revenue": 98267558,
+      "genreCount": 4,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 107
+    }
+  ]
+}

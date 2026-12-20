@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-20",
+  "slots": [
+    "genres",
+    "boxOffice",
+    "rating",
+    "year",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 197,
+      "title": "Braveheart",
+      "poster": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+      "year": 1995,
+      "rating": 7.946,
+      "revenue": 213216216,
+      "genreCount": 3,
+      "genres": [
+        "History",
+        "Drama",
+        "War"
+      ],
+      "runtime": 178
+    },
+    {
+      "id": 679,
+      "title": "Aliens",
+      "poster": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+      "year": 1986,
+      "rating": 7.97,
+      "revenue": 183316455,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 398818,
+      "title": "Call Me by Your Name",
+      "poster": "/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
+      "year": 2017,
+      "rating": 8.074,
+      "revenue": 43143046,
+      "genreCount": 2,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 9674,
+      "title": "Ring 0",
+      "poster": "/nuhEWlaoMD00rTDCiYxdEc7d1tD.jpg",
+      "year": 2000,
+      "rating": 6.139,
+      "revenue": 11918069,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": 99
+    },
+    {
+      "id": 18240,
+      "title": "The Proposal",
+      "poster": "/6stnAm1wSek8ZrislwK4xGTyCnt.jpg",
+      "year": 2009,
+      "rating": 7.181,
+      "revenue": 317400000,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": 108
+    }
+  ]
+}

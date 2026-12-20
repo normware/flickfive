@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "slots": [
+    "rating",
+    "runtime",
+    "boxOffice",
+    "year",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 189,
+      "title": "Sin City: A Dame to Kill For",
+      "poster": "/50kALxDX4mmzIRljbNbPY0u4cie.jpg",
+      "year": 2014,
+      "rating": 6.404,
+      "revenue": 39407616,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 102
+    },
+    {
+      "id": 1572,
+      "title": "Die Hard: With a Vengeance",
+      "poster": "/buqmCdFQEWwEpL3agGgg2GVjN2d.jpg",
+      "year": 1995,
+      "rating": 7.291,
+      "revenue": 366101666,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 128
+    },
+    {
+      "id": 675353,
+      "title": "Sonic the Hedgehog 2",
+      "poster": "/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
+      "year": 2022,
+      "rating": 7.401,
+      "revenue": 405421518,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "runtime": 123
+    },
+    {
+      "id": 1755291,
+      "title": "NAZA",
+      "poster": "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+      "year": 2026,
+      "rating": 8.075,
+      "revenue": 14966053,
+      "genreCount": 1,
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": 77
+    },
+    {
+      "id": 744,
+      "title": "Top Gun",
+      "poster": "/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
+      "year": 1986,
+      "rating": 7.07,
+      "revenue": 356830601,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 110
+    }
+  ]
+}

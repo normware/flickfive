@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "slots": [
+    "boxOffice",
+    "year",
+    "rating",
+    "genres",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 508,
+      "title": "Love Actually",
+      "poster": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+      "year": 2003,
+      "rating": 7.099,
+      "revenue": 252591708,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": 135
+    },
+    {
+      "id": 1400837,
+      "title": "Other Mommy",
+      "poster": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+      "year": 2026,
+      "rating": 6.592,
+      "revenue": 123247123,
+      "genreCount": 1,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 93
+    },
+    {
+      "id": 812,
+      "title": "Aladdin",
+      "poster": "/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+      "year": 1992,
+      "rating": 7.658,
+      "revenue": 504050219,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "runtime": 91
+    },
+    {
+      "id": 616,
+      "title": "The Last Samurai",
+      "poster": "/a8jmJPs5eZBARmnuEEvZwbjwyz4.jpg",
+      "year": 2003,
+      "rating": 7.614,
+      "revenue": 456800000,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Action",
+        "War"
+      ],
+      "runtime": 154
+    },
+    {
+      "id": 514847,
+      "title": "The Hunt",
+      "poster": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+      "year": 2020,
+      "rating": 6.659,
+      "revenue": 12460447,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": 90
+    }
+  ]
+}

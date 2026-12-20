@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-17",
+  "slots": [
+    "rating",
+    "year",
+    "boxOffice",
+    "genres",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 281957,
+      "title": "The Revenant",
+      "poster": "/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "year": 2015,
+      "rating": 7.542,
+      "revenue": 532950503,
+      "genreCount": 3,
+      "genres": [
+        "Western",
+        "Drama",
+        "Adventure"
+      ],
+      "runtime": 157
+    },
+    {
+      "id": 11308,
+      "title": "The Hotel New Hampshire",
+      "poster": "/9XGGGniMtBqhox7JAV5JujlUqFz.jpg",
+      "year": 1984,
+      "rating": 5.7,
+      "revenue": 5100000,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 110
+    },
+    {
+      "id": 601,
+      "title": "E.T. the Extra-Terrestrial",
+      "poster": "/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+      "year": 1982,
+      "rating": 7.518,
+      "revenue": 797307407,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Family"
+      ],
+      "runtime": 115
+    },
+    {
+      "id": 1284777,
+      "title": "Oscar: Return of the Mammoth",
+      "poster": "/2NlDqOhYotm9jLWPmjaG4S1Iqn3.jpg",
+      "year": 2025,
+      "rating": 8,
+      "revenue": 218593,
+      "genreCount": 4,
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 110
+    },
+    {
+      "id": 843352,
+      "title": "Legend of the White Dragon",
+      "poster": "/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "year": 2026,
+      "rating": 6.7,
+      "revenue": 643643,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "runtime": 97
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-26",
+  "slots": [
+    "genres",
+    "runtime",
+    "year",
+    "rating",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 16859,
+      "title": "Kiki's Delivery Service",
+      "poster": "/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
+      "year": 1989,
+      "rating": 7.842,
+      "revenue": 4493017,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 103
+    },
+    {
+      "id": 791523,
+      "title": "Wildwood",
+      "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "year": 2026,
+      "rating": 8.271,
+      "revenue": 82825264,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 411088,
+      "title": "The Invisible Guest",
+      "poster": "/fptnZJbLzKUHeNlYrAynbyoL5YJ.jpg",
+      "year": 2016,
+      "rating": 8.06,
+      "revenue": 30000000,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 107
+    },
+    {
+      "id": 9279,
+      "title": "Jingle All the Way",
+      "poster": "/vhdLrQ3P2JxlxsTREUsr2nbtnjS.jpg",
+      "year": 1996,
+      "rating": 6.1,
+      "revenue": 129832389,
+      "genreCount": 3,
+      "genres": [
+        "Family",
+        "Adventure",
+        "Comedy"
+      ],
+      "runtime": 89
+    },
+    {
+      "id": 296096,
+      "title": "Me Before You",
+      "poster": "/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
+      "year": 2016,
+      "rating": 7.927,
+      "revenue": 207945075,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 110
+    }
+  ]
+}

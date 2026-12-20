@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-12",
+  "slots": [
+    "rating",
+    "genres",
+    "year",
+    "boxOffice",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 1213243,
+      "title": "Toxic",
+      "poster": "/5RTd3YCLWbEhbe9OXRuNX3pbT5U.jpg",
+      "year": 2026,
+      "rating": 7.594,
+      "revenue": 3386250,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 192
+    },
+    {
+      "id": 38,
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "poster": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+      "year": 2004,
+      "rating": 8.1,
+      "revenue": 72258126,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 108
+    },
+    {
+      "id": 399566,
+      "title": "Godzilla vs. Kong",
+      "poster": "/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg",
+      "year": 2021,
+      "rating": 7.508,
+      "revenue": 470116094,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 114
+    },
+    {
+      "id": 315011,
+      "title": "Shin Godzilla",
+      "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+      "year": 2016,
+      "rating": 7.257,
+      "revenue": 78053145,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Horror"
+      ],
+      "runtime": 120
+    },
+    {
+      "id": 9552,
+      "title": "The Exorcist",
+      "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "year": 1973,
+      "rating": 7.752,
+      "revenue": 430872776,
+      "genreCount": 1,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 122
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "slots": [
+    "genres",
+    "year",
+    "boxOffice",
+    "rating",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 11688,
+      "title": "The Emperor's New Groove",
+      "poster": "/wwbgkXQBEKtnyIJapk6gUgWkVw8.jpg",
+      "year": 2000,
+      "rating": 7.564,
+      "revenue": 169327687,
+      "genreCount": 5,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 78
+    },
+    {
+      "id": 260514,
+      "title": "Cars 3",
+      "poster": "/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg",
+      "year": 2017,
+      "rating": 6.865,
+      "revenue": 383925276,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family",
+        "Adventure",
+        "Comedy"
+      ],
+      "runtime": 102
+    },
+    {
+      "id": 1255833,
+      "title": "Whalefall",
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "year": 2026,
+      "rating": 7.222,
+      "revenue": 39251917,
+      "genreCount": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": 106
+    },
+    {
+      "id": 1195803,
+      "title": "Wicker",
+      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "year": 2026,
+      "rating": 7.558,
+      "revenue": 40570361,
+      "genreCount": 3,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime": 105
+    },
+    {
+      "id": 568124,
+      "title": "Encanto",
+      "poster": "/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+      "year": 2021,
+      "rating": 7.558,
+      "revenue": 261292688,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 102
+    }
+  ]
+}

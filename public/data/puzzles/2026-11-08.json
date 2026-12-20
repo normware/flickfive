@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-08",
+  "slots": [
+    "genres",
+    "rating",
+    "year",
+    "runtime",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 616037,
+      "title": "Thor: Love and Thunder",
+      "poster": "/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+      "year": 2022,
+      "rating": 6.345,
+      "revenue": 760928081,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Comedy"
+      ],
+      "runtime": 119
+    },
+    {
+      "id": 1423191,
+      "title": "Resident Evil",
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "year": 2026,
+      "rating": 7.522,
+      "revenue": 409816199,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 94
+    },
+    {
+      "id": 1302904,
+      "title": "Practical Magic 2",
+      "poster": "/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+      "year": 2026,
+      "rating": 7.163,
+      "revenue": 105690022,
+      "genreCount": 3,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime": 130
+    },
+    {
+      "id": 977942,
+      "title": "The Uprising",
+      "poster": "/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
+      "year": 2026,
+      "rating": 7.761,
+      "revenue": 10420741,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "runtime": 128
+    },
+    {
+      "id": 822653,
+      "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "poster": "/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
+      "year": 2026,
+      "rating": 8,
+      "revenue": 15800000,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Fantasy"
+      ],
+      "runtime": 120
+    }
+  ]
+}

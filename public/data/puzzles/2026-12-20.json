@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "slots": [
+    "year",
+    "genres",
+    "rating",
+    "boxOffice",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 1593,
+      "title": "Night at the Museum",
+      "poster": "/pDsAAYf6Zn0yiAGJ6lYGs6hoZ4E.jpg",
+      "year": 2006,
+      "rating": 6.602,
+      "revenue": 574480841,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "runtime": 108
+    },
+    {
+      "id": 170,
+      "title": "28 Days Later",
+      "poster": "/sQckQRt17VaWbo39GIu0TMOiszq.jpg",
+      "year": 2002,
+      "rating": 7.241,
+      "revenue": 82784517,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 113
+    },
+    {
+      "id": 284,
+      "title": "The Apartment",
+      "poster": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+      "year": 1960,
+      "rating": 8.186,
+      "revenue": 25000000,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 126
+    },
+    {
+      "id": 37606,
+      "title": "Valmont",
+      "poster": "/AuCnhQII6ZNgRDrr2N5KyDCnhnj.jpg",
+      "year": 1989,
+      "rating": 6.709,
+      "revenue": 1132112,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 18491,
+      "title": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
+      "year": 1997,
+      "rating": 8.255,
+      "revenue": 26000000,
+      "genreCount": 6,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Drama",
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "runtime": 87
+    }
+  ]
+}

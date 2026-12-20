@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-14",
+  "slots": [
+    "genres",
+    "rating",
+    "boxOffice",
+    "year",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 263115,
+      "title": "Logan",
+      "poster": "/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+      "year": 2017,
+      "rating": 7.823,
+      "revenue": 619021436,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime": 137
+    },
+    {
+      "id": 809,
+      "title": "Shrek 2",
+      "poster": "/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+      "year": 2004,
+      "rating": 7.3,
+      "revenue": 932542741,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy",
+        "Romance"
+      ],
+      "runtime": 92
+    },
+    {
+      "id": 49530,
+      "title": "In Time",
+      "poster": "/3Mwj2sIONQckOZP3YwsUXF7U5I4.jpg",
+      "year": 2011,
+      "rating": 6.97,
+      "revenue": 173900000,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 109
+    },
+    {
+      "id": 843527,
+      "title": "The Idea of You",
+      "poster": "/Y5P4Q3q8nrruZ9aD3wXeJS2Plg.jpg",
+      "year": 2024,
+      "rating": 7.222,
+      "revenue": 36178,
+      "genreCount": 4,
+      "genres": [
+        "Music",
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": 116
+    },
+    {
+      "id": 131634,
+      "title": "The Hunger Games: Mockingjay - Part 2",
+      "poster": "/lImKHDfExAulp16grYm8zD5eONE.jpg",
+      "year": 2015,
+      "rating": 6.899,
+      "revenue": 653428261,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 137
+    }
+  ]
+}

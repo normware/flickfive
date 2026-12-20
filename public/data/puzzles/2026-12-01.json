@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "slots": [
+    "boxOffice",
+    "genres",
+    "year",
+    "rating",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 110415,
+      "title": "Snowpiercer",
+      "poster": "/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg",
+      "year": 2013,
+      "rating": 6.91,
+      "revenue": 86758912,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Drama"
+      ],
+      "runtime": 127
+    },
+    {
+      "id": 1283515,
+      "title": "Verity",
+      "poster": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "year": 2026,
+      "rating": 6.976,
+      "revenue": 181106397,
+      "genreCount": 2,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 117
+    },
+    {
+      "id": 36557,
+      "title": "Casino Royale",
+      "poster": "/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+      "year": 2006,
+      "rating": 7.6,
+      "revenue": 599045960,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 144
+    },
+    {
+      "id": 913290,
+      "title": "Barbarian",
+      "poster": "/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg",
+      "year": 2022,
+      "rating": 6.887,
+      "revenue": 45400000,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 103
+    },
+    {
+      "id": 11423,
+      "title": "Memories of Murder",
+      "poster": "/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg",
+      "year": 2003,
+      "rating": 8.065,
+      "revenue": 26000000,
+      "genreCount": 3,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 131
+    }
+  ]
+}

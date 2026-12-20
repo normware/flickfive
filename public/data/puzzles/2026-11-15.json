@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-15",
+  "slots": [
+    "runtime",
+    "genres",
+    "rating",
+    "year",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 1263337,
+      "title": "Heart of the Beast",
+      "poster": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "year": 2026,
+      "rating": 7.6,
+      "revenue": 188966885,
+      "genreCount": 2,
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 101
+    },
+    {
+      "id": 13207,
+      "title": "Friday the 13th",
+      "poster": "/88wlJ4teYlck4hJ2bnlxBrAVh0m.jpg",
+      "year": 2009,
+      "rating": 5.788,
+      "revenue": 91509154,
+      "genreCount": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": 97
+    },
+    {
+      "id": 562,
+      "title": "Die Hard",
+      "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "year": 1988,
+      "rating": 7.817,
+      "revenue": 140767956,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 299537,
+      "title": "Captain Marvel",
+      "poster": "/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+      "year": 2019,
+      "rating": 6.764,
+      "revenue": 1131416446,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 124
+    },
+    {
+      "id": 1228834,
+      "title": "The Fix",
+      "poster": "/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
+      "year": 2026,
+      "rating": 5.8,
+      "revenue": 1279761,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 142
+    }
+  ]
+}

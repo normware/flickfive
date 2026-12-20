@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "slots": [
+    "year",
+    "rating",
+    "runtime",
+    "boxOffice",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 257344,
+      "title": "Pixels",
+      "poster": "/d26S5EfVXLNxRXqyFy1yyl3qRq3.jpg",
+      "year": 2015,
+      "rating": 5.79,
+      "revenue": 244874809,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime": 106
+    },
+    {
+      "id": 338953,
+      "title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "poster": "/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg",
+      "year": 2022,
+      "rating": 6.616,
+      "revenue": 407200000,
+      "genreCount": 2,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "runtime": 142
+    },
+    {
+      "id": 15121,
+      "title": "The Sound of Music",
+      "poster": "/5qQTu2iGTiQ2UvyGp0beQAZ2rKx.jpg",
+      "year": 1965,
+      "rating": 7.732,
+      "revenue": 286214286,
+      "genreCount": 4,
+      "genres": [
+        "Drama",
+        "Family",
+        "Music",
+        "Romance"
+      ],
+      "runtime": 174
+    },
+    {
+      "id": 10437,
+      "title": "The Muppet Christmas Carol",
+      "poster": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "year": 1992,
+      "rating": 7.469,
+      "revenue": 34524312,
+      "genreCount": 5,
+      "genres": [
+        "Music",
+        "Comedy",
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
+      "runtime": 86
+    },
+    {
+      "id": 934433,
+      "title": "Scream VI",
+      "poster": "/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+      "year": 2023,
+      "rating": 6.9,
+      "revenue": 169063850,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 123
+    }
+  ]
+}

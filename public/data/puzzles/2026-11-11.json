@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-11",
+  "slots": [
+    "boxOffice",
+    "year",
+    "runtime",
+    "rating",
+    "genres"
+  ],
+  "movies": [
+    {
+      "id": 103,
+      "title": "Taxi Driver",
+      "poster": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+      "year": 1976,
+      "rating": 8.1,
+      "revenue": 28579636,
+      "genreCount": 2,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 114
+    },
+    {
+      "id": 1465063,
+      "title": "Forgotten Island",
+      "poster": "/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+      "year": 2026,
+      "rating": 8.002,
+      "revenue": 77366134,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 109
+    },
+    {
+      "id": 9963,
+      "title": "Premonition",
+      "poster": "/vKW1XIYrIqVrbCaYj9FQDHKXR8R.jpg",
+      "year": 2007,
+      "rating": 6.3,
+      "revenue": 84297309,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 96
+    },
+    {
+      "id": 111,
+      "title": "Scarface",
+      "poster": "/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
+      "year": 1983,
+      "rating": 8.154,
+      "revenue": 66023329,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 170
+    },
+    {
+      "id": 8871,
+      "title": "How the Grinch Stole Christmas",
+      "poster": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "year": 2000,
+      "rating": 6.783,
+      "revenue": 345800000,
+      "genreCount": 3,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 105
+    }
+  ]
+}

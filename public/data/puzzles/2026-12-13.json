@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-13",
+  "slots": [
+    "runtime",
+    "year",
+    "rating",
+    "genres",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 927,
+      "title": "Gremlins",
+      "poster": "/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+      "year": 1984,
+      "rating": 7.149,
+      "revenue": 165449255,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Comedy"
+      ],
+      "runtime": 106
+    },
+    {
+      "id": 270946,
+      "title": "Penguins of Madagascar",
+      "poster": "/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
+      "year": 2014,
+      "rating": 6.552,
+      "revenue": 373515621,
+      "genreCount": 4,
+      "genres": [
+        "Family",
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "runtime": 92
+    },
+    {
+      "id": 1771,
+      "title": "Captain America: The First Avenger",
+      "poster": "/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+      "year": 2011,
+      "rating": 7.013,
+      "revenue": 370569774,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 124
+    },
+    {
+      "id": 454626,
+      "title": "Sonic the Hedgehog",
+      "poster": "/aQvJ5WPzZgYVDrxLX4R6cLJCEaQ.jpg",
+      "year": 2020,
+      "rating": 7.258,
+      "revenue": 319715683,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 99
+    },
+    {
+      "id": 637,
+      "title": "Life Is Beautiful",
+      "poster": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+      "year": 1997,
+      "rating": 8.433,
+      "revenue": 230098753,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 116
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "slots": [
+    "boxOffice",
+    "runtime",
+    "rating",
+    "genres",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 10674,
+      "title": "Mulan",
+      "poster": "/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "year": 1998,
+      "rating": 7.9,
+      "revenue": 304320254,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "runtime": 88
+    },
+    {
+      "id": 1248832,
+      "title": "Digger",
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "year": 2026,
+      "rating": 7.5,
+      "revenue": 50850116,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129
+    },
+    {
+      "id": 127585,
+      "title": "X-Men: Days of Future Past",
+      "poster": "/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+      "year": 2014,
+      "rating": 7.541,
+      "revenue": 748045700,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 426063,
+      "title": "Nosferatu",
+      "poster": "/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+      "year": 2024,
+      "rating": 6.734,
+      "revenue": 181805645,
+      "genreCount": 2,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "runtime": 133
+    },
+    {
+      "id": 801688,
+      "title": "Kalki 2898-AD",
+      "poster": "/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
+      "year": 2024,
+      "rating": 6.4,
+      "revenue": 141000000,
+      "genreCount": 4,
+      "genres": [
+        "Drama",
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "runtime": 176
+    }
+  ]
+}

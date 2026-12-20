@@ -1,0 +1,84 @@
+{
+  "date": "2026-08-19",
+  "slots": [
+    "runtime",
+    "boxOffice",
+    "rating",
+    "genres",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 5721,
+      "title": "Vixen!",
+      "poster": "/9KMZWDA3xTrlgrScqdMisINQmsh.jpg",
+      "year": 1968,
+      "rating": 5.486,
+      "revenue": 8000000,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 72
+    },
+    {
+      "id": 1226863,
+      "title": "The Super Mario Galaxy Movie",
+      "poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "year": 2026,
+      "rating": 8.244,
+      "revenue": 1012203331,
+      "genreCount": 5,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "runtime": 98
+    },
+    {
+      "id": 687163,
+      "title": "Project Hail Mary",
+      "poster": "/yihdXomYb5kTeSivtFndMy5iDmf.jpg",
+      "year": 2026,
+      "rating": 8.653,
+      "revenue": 684234722,
+      "genreCount": 2,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 157
+    },
+    {
+      "id": 299534,
+      "title": "Avengers: Endgame",
+      "poster": "/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg",
+      "year": 2019,
+      "rating": 8.239,
+      "revenue": 2799439100,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 181
+    },
+    {
+      "id": 1273221,
+      "title": "Scary Movie",
+      "poster": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
+      "year": 2026,
+      "rating": 6.458,
+      "revenue": 231467451,
+      "genreCount": 1,
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 96
+    }
+  ]
+}

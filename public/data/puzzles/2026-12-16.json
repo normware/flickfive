@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "slots": [
+    "genres",
+    "boxOffice",
+    "year",
+    "runtime",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 206647,
+      "title": "Spectre",
+      "poster": "/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
+      "year": 2015,
+      "rating": 6.578,
+      "revenue": 880707597,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 148
+    },
+    {
+      "id": 487680,
+      "title": "The Kitchen",
+      "poster": "/l3smhHvnczXg8E2WzysRVKIXSYJ.jpg",
+      "year": 2019,
+      "rating": 6.122,
+      "revenue": 16000000,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 103
+    },
+    {
+      "id": 1281331,
+      "title": "The Social Reckoning",
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "year": 2026,
+      "rating": 6.785,
+      "revenue": 18072243,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 113
+    },
+    {
+      "id": 607,
+      "title": "Men in Black",
+      "poster": "/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",
+      "year": 1997,
+      "rating": 7.237,
+      "revenue": 589390539,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime": 98
+    },
+    {
+      "id": 162,
+      "title": "Edward Scissorhands",
+      "poster": "/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg",
+      "year": 1990,
+      "rating": 7.718,
+      "revenue": 86024005,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 105
+    }
+  ]
+}

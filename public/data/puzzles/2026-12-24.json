@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "slots": [
+    "genres",
+    "rating",
+    "runtime",
+    "boxOffice",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 458156,
+      "title": "John Wick: Chapter 3 - Parabellum",
+      "poster": "/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg",
+      "year": 2019,
+      "rating": 7.437,
+      "revenue": 328349908,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 131
+    },
+    {
+      "id": 100402,
+      "title": "Captain America: The Winter Soldier",
+      "poster": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+      "year": 2014,
+      "rating": 7.65,
+      "revenue": 714766572,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 575264,
+      "title": "Mission: Impossible - Dead Reckoning Part One",
+      "poster": "/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+      "year": 2023,
+      "rating": 7.498,
+      "revenue": 571125435,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 164
+    },
+    {
+      "id": 1515729,
+      "title": "Blast",
+      "poster": "/mZZBUaAXSeEeO3RovqJssBQyxfK.jpg",
+      "year": 2026,
+      "rating": 7.784,
+      "revenue": 798851,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 143
+    },
+    {
+      "id": 118340,
+      "title": "Guardians of the Galaxy",
+      "poster": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+      "year": 2014,
+      "rating": 7.906,
+      "revenue": 772776600,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 121
+    }
+  ]
+}

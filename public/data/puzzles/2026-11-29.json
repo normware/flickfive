@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-29",
+  "slots": [
+    "year",
+    "genres",
+    "rating",
+    "boxOffice",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 1422041,
+      "title": "LA BOLA NEGRA",
+      "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "year": 2026,
+      "rating": 7.896,
+      "revenue": 47570312,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 159
+    },
+    {
+      "id": 4922,
+      "title": "The Curious Case of Benjamin Button",
+      "poster": "/26wEWZYt6yJkwRVkjcbwJEFh9IS.jpg",
+      "year": 2008,
+      "rating": 7.607,
+      "revenue": 335802786,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "runtime": 166
+    },
+    {
+      "id": 146233,
+      "title": "Prisoners",
+      "poster": "/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
+      "year": 2013,
+      "rating": 8.104,
+      "revenue": 122127446,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 153
+    },
+    {
+      "id": 526896,
+      "title": "Morbius",
+      "poster": "/Av8Z2jZhEm1FLkFzMThzz9hndJF.jpg",
+      "year": 2022,
+      "rating": 5.885,
+      "revenue": 167635712,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "runtime": 105
+    },
+    {
+      "id": 1402,
+      "title": "The Pursuit of Happyness",
+      "poster": "/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg",
+      "year": 2006,
+      "rating": 7.884,
+      "revenue": 307077295,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 117
+    }
+  ]
+}

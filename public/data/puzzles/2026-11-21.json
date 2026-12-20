@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-21",
+  "slots": [
+    "runtime",
+    "genres",
+    "boxOffice",
+    "rating",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 153518,
+      "title": "The Angry Birds Movie",
+      "poster": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+      "year": 2016,
+      "rating": 6.295,
+      "revenue": 349779543,
+      "genreCount": 4,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 97
+    },
+    {
+      "id": 18239,
+      "title": "The Twilight Saga: New Moon",
+      "poster": "/k2qTooPlHffgNABNWxeJdGMglPK.jpg",
+      "year": 2009,
+      "rating": 5.979,
+      "revenue": 709827462,
+      "genreCount": 4,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 131
+    },
+    {
+      "id": 337167,
+      "title": "Fifty Shades Freed",
+      "poster": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+      "year": 2018,
+      "rating": 6.666,
+      "revenue": 371985018,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 110
+    },
+    {
+      "id": 346364,
+      "title": "It",
+      "poster": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
+      "year": 2017,
+      "rating": 7.24,
+      "revenue": 719766009,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": 135
+    },
+    {
+      "id": 209112,
+      "title": "Batman v Superman: Dawn of Justice",
+      "poster": "/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+      "year": 2016,
+      "rating": 6.015,
+      "revenue": 874362803,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 152
+    }
+  ]
+}

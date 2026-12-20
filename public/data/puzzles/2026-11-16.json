@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-16",
+  "slots": [
+    "rating",
+    "boxOffice",
+    "genres",
+    "runtime",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 1359,
+      "title": "American Psycho",
+      "poster": "/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
+      "year": 2000,
+      "rating": 7.399,
+      "revenue": 34269748,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 102
+    },
+    {
+      "id": 124905,
+      "title": "Godzilla",
+      "poster": "/tphkjmQq8WebuVwNXelmjLUXuPJ.jpg",
+      "year": 2014,
+      "rating": 6.369,
+      "revenue": 524978362,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime": 123
+    },
+    {
+      "id": 10195,
+      "title": "Thor",
+      "poster": "/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "year": 2011,
+      "rating": 6.772,
+      "revenue": 449326618,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "runtime": 115
+    },
+    {
+      "id": 70160,
+      "title": "The Hunger Games",
+      "poster": "/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
+      "year": 2012,
+      "rating": 7.226,
+      "revenue": 694000000,
+      "genreCount": 4,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 142
+    },
+    {
+      "id": 207,
+      "title": "Dead Poets Society",
+      "poster": "/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+      "year": 1989,
+      "rating": 8.295,
+      "revenue": 235860116,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 129
+    }
+  ]
+}

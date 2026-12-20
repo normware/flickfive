@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-25",
+  "slots": [
+    "rating",
+    "genres",
+    "year",
+    "boxOffice",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 604,
+      "title": "The Matrix Reloaded",
+      "poster": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+      "year": 2003,
+      "rating": 7.087,
+      "revenue": 738599701,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 138
+    },
+    {
+      "id": 512200,
+      "title": "Jumanji: The Next Level",
+      "poster": "/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
+      "year": 2019,
+      "rating": 6.862,
+      "revenue": 801693929,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 123
+    },
+    {
+      "id": 194,
+      "title": "Amélie",
+      "poster": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+      "year": 2001,
+      "rating": 7.922,
+      "revenue": 173921954,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 122
+    },
+    {
+      "id": 1008042,
+      "title": "Talk to Me",
+      "poster": "/kdPMUMJzyYAc4roD52qavX0nLIC.jpg",
+      "year": 2023,
+      "rating": 7.135,
+      "revenue": 91959188,
+      "genreCount": 1,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 95
+    },
+    {
+      "id": 102651,
+      "title": "Maleficent",
+      "poster": "/ik8PugpL41s137RAWEGTAWu0dPo.jpg",
+      "year": 2014,
+      "rating": 7.088,
+      "revenue": 758539785,
+      "genreCount": 5,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Action",
+        "Family",
+        "Romance"
+      ],
+      "runtime": 97
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-10",
+  "slots": [
+    "rating",
+    "genres",
+    "boxOffice",
+    "runtime",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 7131,
+      "title": "Van Helsing",
+      "poster": "/gsFun8nATm52aGHeT8ueAel98nE.jpg",
+      "year": 2004,
+      "rating": 6.432,
+      "revenue": 300257475,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Action"
+      ],
+      "runtime": 132
+    },
+    {
+      "id": 27,
+      "title": "9 Songs",
+      "poster": "/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
+      "year": 2004,
+      "rating": 5.5,
+      "revenue": 1574623,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "runtime": 70
+    },
+    {
+      "id": 1366,
+      "title": "Rocky",
+      "poster": "/1mcJmdbRLusxhoSGjFI3pbEboXt.jpg",
+      "year": 1976,
+      "rating": 7.803,
+      "revenue": 117253345,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 119
+    },
+    {
+      "id": 949,
+      "title": "Heat",
+      "poster": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+      "year": 1995,
+      "rating": 7.948,
+      "revenue": 187400000,
+      "genreCount": 3,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action"
+      ],
+      "runtime": 170
+    },
+    {
+      "id": 1377237,
+      "title": "Runner",
+      "poster": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+      "year": 2026,
+      "rating": 8.199,
+      "revenue": 18094381,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "runtime": 98
+    }
+  ]
+}

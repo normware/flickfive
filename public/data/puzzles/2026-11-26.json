@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-26",
+  "slots": [
+    "year",
+    "boxOffice",
+    "genres",
+    "runtime",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 745,
+      "title": "The Sixth Sense",
+      "poster": "/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+      "year": 1999,
+      "rating": 7.958,
+      "revenue": 672800000,
+      "genreCount": 3,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": 107
+    },
+    {
+      "id": 843,
+      "title": "In the Mood for Love",
+      "poster": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "year": 2000,
+      "rating": 8.087,
+      "revenue": 15867968,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 99
+    },
+    {
+      "id": 754,
+      "title": "Face/Off",
+      "poster": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+      "year": 1997,
+      "rating": 7.063,
+      "revenue": 245700000,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Science Fiction"
+      ],
+      "runtime": 139
+    },
+    {
+      "id": 374720,
+      "title": "Dunkirk",
+      "poster": "/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+      "year": 2017,
+      "rating": 7.451,
+      "revenue": 549136737,
+      "genreCount": 3,
+      "genres": [
+        "War",
+        "Action",
+        "History"
+      ],
+      "runtime": 107
+    },
+    {
+      "id": 57158,
+      "title": "The Hobbit: The Desolation of Smaug",
+      "poster": "/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+      "year": 2013,
+      "rating": 7.58,
+      "revenue": 958400000,
+      "genreCount": 3,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Action"
+      ],
+      "runtime": 161
+    }
+  ]
+}

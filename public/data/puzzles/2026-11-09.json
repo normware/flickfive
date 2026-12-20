@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-09",
+  "slots": [
+    "year",
+    "genres",
+    "runtime",
+    "rating",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 370172,
+      "title": "No Time to Die",
+      "poster": "/iUgygt3fscRoKWCV1d0C7FbM9TP.jpg",
+      "year": 2021,
+      "rating": 7.336,
+      "revenue": 774153024,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
+      "runtime": 163
+    },
+    {
+      "id": 77338,
+      "title": "The Intouchables",
+      "poster": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+      "year": 2011,
+      "rating": 8.274,
+      "revenue": 426590315,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": 113
+    },
+    {
+      "id": 929590,
+      "title": "Civil War",
+      "poster": "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+      "year": 2024,
+      "rating": 6.841,
+      "revenue": 126542249,
+      "genreCount": 3,
+      "genres": [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "runtime": 109
+    },
+    {
+      "id": 539,
+      "title": "Psycho",
+      "poster": "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+      "year": 1960,
+      "rating": 8.405,
+      "revenue": 50000000,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "runtime": 109
+    },
+    {
+      "id": 377,
+      "title": "A Nightmare on Elm Street",
+      "poster": "/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg",
+      "year": 1984,
+      "rating": 7.357,
+      "revenue": 57004513,
+      "genreCount": 1,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 91
+    }
+  ]
+}

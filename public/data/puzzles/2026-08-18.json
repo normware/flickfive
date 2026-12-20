@@ -1,0 +1,88 @@
+{
+  "date": "2026-08-18",
+  "slots": [
+    "genres",
+    "year",
+    "runtime",
+    "boxOffice",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 83533,
+      "title": "Avatar: Fire and Ash",
+      "poster": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+      "year": 2025,
+      "rating": 7.645,
+      "revenue": 1485999890,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 198
+    },
+    {
+      "id": 155,
+      "title": "The Dark Knight",
+      "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "year": 2008,
+      "rating": 8.534,
+      "revenue": 1004558444,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 152
+    },
+    {
+      "id": 1083381,
+      "title": "Backrooms",
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "year": 2026,
+      "rating": 7.099,
+      "revenue": 393135906,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "runtime": 111
+    },
+    {
+      "id": 1110034,
+      "title": "Kraken",
+      "poster": "/xdZ8k5s8DTwWyPBMIcflrYLgcAK.jpg",
+      "year": 2026,
+      "rating": 6.285,
+      "revenue": 14329678,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 94
+    },
+    {
+      "id": 1419406,
+      "title": "The Shadow's Edge",
+      "poster": "/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
+      "year": 2025,
+      "rating": 8.098,
+      "revenue": 174400000,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 142
+    }
+  ]
+}

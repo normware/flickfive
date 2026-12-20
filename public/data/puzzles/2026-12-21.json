@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-21",
+  "slots": [
+    "rating",
+    "boxOffice",
+    "runtime",
+    "genres",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 620,
+      "title": "Ghostbusters",
+      "poster": "/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
+      "year": 1984,
+      "rating": 7.496,
+      "revenue": 296640120,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 105
+    },
+    {
+      "id": 9714,
+      "title": "Home Alone 3",
+      "poster": "/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+      "year": 1997,
+      "rating": 5.276,
+      "revenue": 79082515,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 102
+    },
+    {
+      "id": 9738,
+      "title": "Fantastic Four",
+      "poster": "/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
+      "year": 2005,
+      "rating": 5.817,
+      "revenue": 333535934,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "runtime": 125
+    },
+    {
+      "id": 122906,
+      "title": "About Time",
+      "poster": "/ls6zswrOZVhCXQBh96DlbnLBajM.jpg",
+      "year": 2013,
+      "rating": 7.898,
+      "revenue": 87100449,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Fantasy"
+      ],
+      "runtime": 123
+    },
+    {
+      "id": 858035,
+      "title": "Klara and the Sun",
+      "poster": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "year": 2026,
+      "rating": 6.379,
+      "revenue": 1691141,
+      "genreCount": 2,
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "runtime": 116
+    }
+  ]
+}

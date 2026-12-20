@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-24",
+  "slots": [
+    "year",
+    "rating",
+    "runtime",
+    "genres",
+    "boxOffice"
+  ],
+  "movies": [
+    {
+      "id": 9470,
+      "title": "Kung Fu Hustle",
+      "poster": "/exbyTbrvRUDKN2mcNEuVor4VFQW.jpg",
+      "year": 2004,
+      "rating": 7.524,
+      "revenue": 102034104,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Fantasy"
+      ],
+      "runtime": 99
+    },
+    {
+      "id": 1269325,
+      "title": "Drishyam: The Conclusion",
+      "poster": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "year": 2026,
+      "rating": 7.9,
+      "revenue": 62095975,
+      "genreCount": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": 148
+    },
+    {
+      "id": 854,
+      "title": "The Mask",
+      "poster": "/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+      "year": 1994,
+      "rating": 7.002,
+      "revenue": 351583407,
+      "genreCount": 4,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Crime",
+        "Romance"
+      ],
+      "runtime": 101
+    },
+    {
+      "id": 4588,
+      "title": "Lust, Caution",
+      "poster": "/6c1tqfJEBuIyhQC19SLlLQAUAvJ.jpg",
+      "year": 2007,
+      "rating": 7.3,
+      "revenue": 67100000,
+      "genreCount": 4,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "runtime": 158
+    },
+    {
+      "id": 82690,
+      "title": "Wreck-It Ralph",
+      "poster": "/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg",
+      "year": 2012,
+      "rating": 7.36,
+      "revenue": 471222889,
+      "genreCount": 4,
+      "genres": [
+        "Family",
+        "Animation",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 101
+    }
+  ]
+}

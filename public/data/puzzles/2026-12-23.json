@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "slots": [
+    "runtime",
+    "genres",
+    "boxOffice",
+    "year",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 1458099,
+      "title": "The Only Living Pickpocket in New York",
+      "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "year": 2026,
+      "rating": 7.109,
+      "revenue": 5991293,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 89
+    },
+    {
+      "id": 644,
+      "title": "A.I. Artificial Intelligence",
+      "poster": "/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+      "year": 2001,
+      "rating": 7.078,
+      "revenue": 235926552,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 146
+    },
+    {
+      "id": 287903,
+      "title": "Krampus",
+      "poster": "/sAolMRD9rFSTU7tssfFuLEJJa7w.jpg",
+      "year": 2015,
+      "rating": 6.215,
+      "revenue": 61800000,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 98
+    },
+    {
+      "id": 149,
+      "title": "Akira",
+      "poster": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
+      "year": 1988,
+      "rating": 7.939,
+      "revenue": 56725538,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 124
+    },
+    {
+      "id": 840430,
+      "title": "The Holdovers",
+      "poster": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "year": 2023,
+      "rating": 7.651,
+      "revenue": 42513270,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": 133
+    }
+  ]
+}

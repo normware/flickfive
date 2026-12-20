@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "slots": [
+    "rating",
+    "boxOffice",
+    "genres",
+    "year",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 1064213,
+      "title": "Anora",
+      "poster": "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+      "year": 2024,
+      "rating": 7.079,
+      "revenue": 56286295,
+      "genreCount": 3,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 139
+    },
+    {
+      "id": 119450,
+      "title": "Dawn of the Planet of the Apes",
+      "poster": "/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
+      "year": 2014,
+      "rating": 7.344,
+      "revenue": 710644566,
+      "genreCount": 4,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 130
+    },
+    {
+      "id": 1153576,
+      "title": "Street Fighter",
+      "poster": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "year": 2026,
+      "rating": 6.5,
+      "revenue": 102369567,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "runtime": 120
+    },
+    {
+      "id": 530385,
+      "title": "Midsommar",
+      "poster": "/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg",
+      "year": 2019,
+      "rating": 7.141,
+      "revenue": 48498408,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 147
+    },
+    {
+      "id": 1234139,
+      "title": "Jailer 2",
+      "poster": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+      "year": 2026,
+      "rating": 7.542,
+      "revenue": 85115348,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 165
+    }
+  ]
+}

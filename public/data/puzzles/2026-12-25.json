@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-25",
+  "slots": [
+    "rating",
+    "boxOffice",
+    "genres",
+    "runtime",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 640146,
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "poster": "/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
+      "year": 2023,
+      "rating": 6.186,
+      "revenue": 476071180,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "runtime": 125
+    },
+    {
+      "id": 259316,
+      "title": "Fantastic Beasts and Where to Find Them",
+      "poster": "/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg",
+      "year": 2016,
+      "rating": 7.3,
+      "revenue": 809342332,
+      "genreCount": 2,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "runtime": 133
+    },
+    {
+      "id": 353486,
+      "title": "Jumanji: Welcome to the Jungle",
+      "poster": "/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg",
+      "year": 2017,
+      "rating": 6.824,
+      "revenue": 995339117,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 119
+    },
+    {
+      "id": 1400940,
+      "title": "Clayface",
+      "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "year": 2026,
+      "rating": 7.735,
+      "revenue": 138055308,
+      "genreCount": 3,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": 109
+    },
+    {
+      "id": 1437396,
+      "title": "Your Mother Your Mother Your Mother",
+      "poster": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "year": 2026,
+      "rating": 6.552,
+      "revenue": 3867688,
+      "genreCount": 2,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 112
+    }
+  ]
+}

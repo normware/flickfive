@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "slots": [
+    "runtime",
+    "genres",
+    "rating",
+    "boxOffice",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 311,
+      "title": "Once Upon a Time in America",
+      "poster": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+      "year": 1984,
+      "rating": 8.366,
+      "revenue": 5500000,
+      "genreCount": 2,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 139
+    },
+    {
+      "id": 812583,
+      "title": "Wake Up Dead Man: A Knives Out Mystery",
+      "poster": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
+      "year": 2025,
+      "rating": 7.216,
+      "revenue": 4000000,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Comedy"
+      ],
+      "runtime": 145
+    },
+    {
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "poster": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "year": 2026,
+      "rating": 8.3,
+      "revenue": 127076689,
+      "genreCount": 1,
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": 175
+    },
+    {
+      "id": 524434,
+      "title": "Eternals",
+      "poster": "/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+      "year": 2021,
+      "rating": 6.7,
+      "revenue": 402064899,
+      "genreCount": 3,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime": 156
+    },
+    {
+      "id": 787699,
+      "title": "Wonka",
+      "poster": "/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+      "year": 2023,
+      "rating": 7.03,
+      "revenue": 634502312,
+      "genreCount": 3,
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 117
+    }
+  ]
+}

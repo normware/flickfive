@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-27",
+  "slots": [
+    "genres",
+    "rating",
+    "runtime",
+    "boxOffice",
+    "year"
+  ],
+  "movies": [
+    {
+      "id": 8681,
+      "title": "Taken",
+      "poster": "/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+      "year": 2008,
+      "rating": 7.418,
+      "revenue": 226830568,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 94
+    },
+    {
+      "id": 378064,
+      "title": "A Silent Voice: The Movie",
+      "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+      "year": 2016,
+      "rating": 8.398,
+      "revenue": 30819442,
+      "genreCount": 3,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 129
+    },
+    {
+      "id": 339403,
+      "title": "Baby Driver",
+      "poster": "/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
+      "year": 2017,
+      "rating": 7.444,
+      "revenue": 226945087,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "runtime": 113
+    },
+    {
+      "id": 1375441,
+      "title": "Primetime",
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "year": 2026,
+      "rating": 6.705,
+      "revenue": 62016718,
+      "genreCount": 3,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "runtime": 110
+    },
+    {
+      "id": 5255,
+      "title": "The Polar Express",
+      "poster": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "year": 2004,
+      "rating": 6.726,
+      "revenue": 318432432,
+      "genreCount": 4,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": 100
+    }
+  ]
+}

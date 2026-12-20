@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-04",
+  "slots": [
+    "year",
+    "rating",
+    "genres",
+    "boxOffice",
+    "runtime"
+  ],
+  "movies": [
+    {
+      "id": 508442,
+      "title": "Soul",
+      "poster": "/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+      "year": 2020,
+      "rating": 8.083,
+      "revenue": 121977511,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family",
+        "Music",
+        "Fantasy"
+      ],
+      "runtime": 101
+    },
+    {
+      "id": 670,
+      "title": "Oldboy",
+      "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+      "year": 2003,
+      "rating": 8.232,
+      "revenue": 17500000,
+      "genreCount": 2,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "runtime": 120
+    },
+    {
+      "id": 527774,
+      "title": "Raya and the Last Dragon",
+      "poster": "/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+      "year": 2021,
+      "rating": 7.782,
+      "revenue": 130423032,
+      "genreCount": 5,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "runtime": 107
+    },
+    {
+      "id": 37799,
+      "title": "The Social Network",
+      "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "year": 2010,
+      "rating": 7.38,
+      "revenue": 224920315,
+      "genreCount": 1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 121
+    },
+    {
+      "id": 373571,
+      "title": "Godzilla: King of the Monsters",
+      "poster": "/mzOHg7Q5q9yUmY0b9Esu8Qe6Nnm.jpg",
+      "year": 2019,
+      "rating": 6.676,
+      "revenue": 387300138,
+      "genreCount": 2,
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 132
+    }
+  ]
+}

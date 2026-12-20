@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-17",
+  "slots": [
+    "genres",
+    "runtime",
+    "year",
+    "boxOffice",
+    "rating"
+  ],
+  "movies": [
+    {
+      "id": 353081,
+      "title": "Mission: Impossible - Fallout",
+      "poster": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+      "year": 2018,
+      "rating": 7.454,
+      "revenue": 824171374,
+      "genreCount": 2,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "runtime": 147
+    },
+    {
+      "id": 10494,
+      "title": "Perfect Blue",
+      "poster": "/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
+      "year": 1998,
+      "rating": 8.292,
+      "revenue": 2743097,
+      "genreCount": 2,
+      "genres": [
+        "Animation",
+        "Thriller"
+      ],
+      "runtime": 82
+    },
+    {
+      "id": 273481,
+      "title": "Sicario",
+      "poster": "/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg",
+      "year": 2015,
+      "rating": 7.444,
+      "revenue": 84997446,
+      "genreCount": 3,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 122
+    },
+    {
+      "id": 1581,
+      "title": "The Holiday",
+      "poster": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+      "year": 2006,
+      "rating": 7.098,
+      "revenue": 205233866,
+      "genreCount": 2,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 136
+    },
+    {
+      "id": 140607,
+      "title": "Star Wars: The Force Awakens",
+      "poster": "/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+      "year": 2015,
+      "rating": 7.236,
+      "revenue": 2068223624,
+      "genreCount": 3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 136
+    }
+  ]
+}
