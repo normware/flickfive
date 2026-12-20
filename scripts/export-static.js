@@ -68,7 +68,7 @@ function writeJSON(file, data) {
 
 function exportStatic() {
   const archive = loadArchive();
-  const days = [...(archive.days || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const days = require('./retention').retainedDays(archive.days).sort((a, b) => a.date.localeCompare(b.date));
 
   ensureDir(OUT_DIR);
   cleanPuzzleDir();

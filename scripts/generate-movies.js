@@ -48,8 +48,7 @@ function decrypt(text) {
 function loadArchive() {
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
   if (!fs.existsSync(ARCHIVE_FILE)) return { days: [] };
-  try { return JSON.parse(decrypt(fs.readFileSync(ARCHIVE_FILE, 'utf8'))); }
-  catch { return { days: [] }; }
+  return JSON.parse(decrypt(fs.readFileSync(ARCHIVE_FILE, 'utf8')));
 }
 
 function saveArchive(a) {
@@ -84,6 +83,11 @@ function passesBasic(m) {
 
 async function generate() {
   const archive = loadArchive();
+  const retained = require('./retention').retainedDays(archive.days);
+  if (retained.length !== archive.days.length) {
+    archive.days = retained;
+    saveArchive(archive);
+  }
   const existingDates = new Set(archive.days.map(d => d.date));
   const usedIds = new Set(archive.days.flatMap(d => d.movies.map(m => m.id)));
   const latestDate = archive.days.reduce((latest, day) => {
@@ -103,47 +107,39 @@ async function generate() {
   if (days.length === 0) { console.log('All days already have data.'); return; }
   console.log(`Need data for ${days.length} day(s): ${days.join(', ')}`);
 
-  const allMovies = [];
-  const targetMovieCount = days.length * 5 + 5;
-  const targetPoolSize = Math.max(200, targetMovieCount * 10);
-  for (let page = 1; page <= 50; page++) {
-    const data = await tmdbFetch(`/discover/movie?sort_by=popularity.desc&vote_average.gte=5&primary_release_date.gte=1960-01-01&page=${page}`);
-    if (!data.results || data.results.length === 0) break;
-    allMovies.push(...data.results);
-    if (allMovies.length >= targetPoolSize) break;
-    await new Promise(r => setTimeout(r, 300));
-  }
-
-  console.log(`Fetched ${allMovies.length} movies from TMDB`);
-
-  let candidates = allMovies.filter(m => passesBasic(m) && !usedIds.has(m.id));
-  console.log(`${candidates.length} pass basic filters`);
-
   const detailed = [];
-  for (const movie of candidates) {
-    if (detailed.length >= targetMovieCount) break;
-    try {
-      const d = await tmdbFetch(`/movie/${movie.id}`);
-      await new Promise(r => setTimeout(r, 300));
-      if (!d.revenue || d.revenue <= 0) continue;
-      if (!d.runtime || d.runtime <= 0) continue;
-      if (!d.genres || d.genres.length === 0) continue;
-      detailed.push({
-        id: d.id,
-        title: d.title,
-        poster: d.poster_path,
-        year: new Date(d.release_date).getFullYear(),
-        rating: d.vote_average,
-        revenue: d.revenue,
-        genreCount: d.genres.length,
-        genres: d.genres.map(g => g.name),
-        runtime: d.runtime,
-      });
-    } catch (e) {
-      console.error(`Error fetching ${movie.id}: ${e.message}`);
+  const targetMovieCount = days.length * 5 + 5;
+  for (let page = 1; page <= 50 && detailed.length < targetMovieCount; page++) {
+    const data = await tmdbFetch(`/discover/movie?sort_by=popularity.desc&vote_average.gte=5&primary_release_date.gte=1960-01-01&page=${page}`);
+    if (!data.results?.length) break;
+    await new Promise(r => setTimeout(r, 300));
+    for (const movie of data.results) {
+      if (detailed.length >= targetMovieCount) break;
+      if (usedIds.has(movie.id) || !passesBasic(movie)) continue;
+      usedIds.add(movie.id);
+      try {
+        const d = await tmdbFetch(`/movie/${movie.id}`);
+        await new Promise(r => setTimeout(r, 300));
+        if (!d.revenue || d.revenue <= 0) continue;
+        if (!d.runtime || d.runtime <= 0) continue;
+        if (!d.genres || d.genres.length === 0) continue;
+        detailed.push({
+          id: d.id,
+          title: d.title,
+          poster: d.poster_path,
+          year: new Date(d.release_date).getFullYear(),
+          rating: d.vote_average,
+          revenue: d.revenue,
+          genreCount: d.genres.length,
+          genres: d.genres.map(g => g.name),
+          runtime: d.runtime,
+        });
+      } catch (e) {
+        console.error(`Error fetching ${movie.id}: ${e.message}`);
+      }
     }
-  }
 
+  }
   console.log(`${detailed.length} movies with full details`);
 
   if (detailed.length < days.length * 5) {
